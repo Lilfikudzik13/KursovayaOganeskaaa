@@ -1,40 +1,30 @@
 :root {
-  --bg: #ffffff;
-  --text: #1b1b1b;
-  --muted: #f2f2f2;
-  --border: rgba(0, 0, 0, 0.15);
+    --bg: #f3f3f3;
+    --text: #1b1b1b;
+    --muted: #e4e4e4;
+    --border: rgba(0, 0, 0, 0.12);
 }
 
 :root[data-theme='dark'] {
-  --bg: #181818;
-  --text: #eaeaea;
-  --muted: #2a2a2a;
-  --border: rgba(255, 255, 255, 0.18);
+    --bg: #181818;
+    --text: #eaeaea;
+    --muted: #242424;
+    --border: rgba(255, 255, 255, 0.12);
 }
 
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
-  margin: 0;
-  font-weight: normal;
+    box-sizing: border-box;
+    margin: 0;
+    font-weight: normal;
 }
 
 body {
-  min-height: 100vh;
-  color: var(--text);
-  background:
-    linear-gradient(90deg, rgba(18, 18, 18, 0.12), transparent 16%, transparent 84%, rgba(18, 18, 18, 0.12)),
-    radial-gradient(circle at top center, rgba(255, 255, 255, 0.7), transparent 46%),
-    var(--bg);
-  line-height: 1.6;
-  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
-  font-size: 15px;
-}
-
-:root[data-theme='dark'] body {
-  background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.46), transparent 18%, transparent 82%, rgba(0, 0, 0, 0.46)),
-    radial-gradient(circle at top center, rgba(255, 255, 255, 0.08), transparent 44%),
-    var(--bg);
+    min-height: 100vh;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+    font-size: 15px;
 }

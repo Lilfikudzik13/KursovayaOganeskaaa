@@ -113,8 +113,7 @@ function toggleTheme() {
   text-decoration: none;
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background: linear-gradient(135deg, #3f3f3f, #171717);
-  box-shadow: 0 5px 12px rgba(17, 17, 17, 0.12);
+  background: #2d2d2d;
   font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
   font-weight: 700;
   font-size: 14px;
@@ -123,7 +122,7 @@ function toggleTheme() {
 }
 
 .pageTitle:hover {
-  background: linear-gradient(135deg, #5b5b5b, #1f1f1f);
+  background: #2d2d2d;
   opacity: 1;
 }
 
@@ -158,15 +157,14 @@ function toggleTheme() {
   color: #ffffff;
   opacity: 0.92;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background: linear-gradient(135deg, #3f3f3f, #171717);
-  box-shadow: 0 5px 12px rgba(17, 17, 17, 0.12);
+  background: #2d2d2d;
   font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
   font-size: 14px;
   font-weight: 700;
 }
 
 .link:hover {
-  background: linear-gradient(135deg, #5b5b5b, #1f1f1f);
+  background: #2d2d2d;
   opacity: 1;
 }
 
@@ -176,21 +174,20 @@ function toggleTheme() {
   margin-left: 18px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 4px;
-  background: linear-gradient(135deg, #3f3f3f, #171717);
+  background: #2d2d2d;
   color: #ffffff;
   cursor: pointer;
   font: inherit;
   font-size: 19px;
   line-height: 1;
-  box-shadow: 0 5px 12px rgba(17, 17, 17, 0.12);
 }
 
 .themeBtn:hover {
-  background: linear-gradient(135deg, #5b5b5b, #1f1f1f);
+  background: #2b2b2b;
 }
 
 .on {
-  background: linear-gradient(135deg, #777777, #303030);
+  background: #1f1f1f;
   opacity: 1;
 }
 </style>
