@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import { useRoute } from 'vue-router'
 
 import FavoriteButton from '../components/FavoriteButton.vue'
-import { moviesData } from '../data/movies'
+import  moviesData  from '../data/movies.json'
 
 const route = useRoute()
 const movies = moviesData

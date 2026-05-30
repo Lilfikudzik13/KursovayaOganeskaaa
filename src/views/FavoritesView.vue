@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 
 import FavoriteButton from '../components/FavoriteButton.vue'
-import { moviesData } from '../data/movies'
+import  moviesData  from '../data/movies.json'
 
 const movies = moviesData
 
